@@ -1,0 +1,56 @@
+
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>🌷 Wishlist</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="container">
+    <header class="header">
+      <h1 class="title">🌷 Wishlist</h1>
+      <p class="tagline">мой список желаний</p>
+    </header>
+
+    <section class="add-section">
+      <form id="addForm" class="add-form">
+        <input id="itemInput" class="input" type="text" placeholder="Что хочешь получить?" required />
+        <input id="priceInput" class="input small" type="text" placeholder="Цена (необязательно)" />
+        <button class="btn primary" type="submit">Добавить</button>
+      </form>
+    </section>
+
+    <section class="list-section">
+      <ul id="itemsList" class="items-list"></ul>
+      <p id="emptyNote" class="empty-note">Список пока пуст — начни с первого желания ✨</p>
+    </section>
+
+    <footer class="footer">
+      <button id="clearAll" class="btn ghost">Очистить весь список</button>
+      <p class="credit">Сохранено в браузере · localStorage</p>
+    </footer>
+  </main>
+
+  <template id="itemTemplate">
+    <li class="item">
+      <div class="item-left">
+        <label class="checkbox-wrap">
+          <input type="checkbox" class="received-checkbox" />
+          <span class="checkmark"></span>
+        </label>
+        <div class="item-info">
+          <div class="item-title"></div>
+          <div class="item-meta"></div>
+        </div>
+      </div>
+      <div class="item-actions">
+        <button class="btn small delete">Удалить</button>
+      </div>
+    </li>
+  </template>
+
+  <script src="app.js"></script>
+</body>
+</html>
